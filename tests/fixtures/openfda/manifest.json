@@ -1,0 +1,30 @@
+{
+  "families": {
+    "cardiac-leads": {
+      "event_count": 25,
+      "event_query": "((device.generic_name:\"pacemaker lead\") OR (device.brand_name:\"pacemaker lead\")) OR ((device.generic_name:\"ICD lead\") OR (device.brand_name:\"ICD lead\")) OR ((device.generic_name:\"implantable cardioverter defibrillator lead\") OR (device.brand_name:\"implantable cardioverter defibrillator lead\")) OR ((device.generic_name:\"cardiac resynchronization therapy lead\") OR (device.brand_name:\"cardiac resynchronization therapy lead\")) OR ((device.generic_name:\"CAPSUREFIX\") OR (device.brand_name:\"CAPSUREFIX\"))",
+      "recall_count": 8,
+      "recall_query": "(product_description:\"pacemaker lead\") OR (product_description:\"ICD lead\") OR (product_description:\"implantable cardioverter defibrillator lead\") OR (product_description:\"cardiac resynchronization therapy lead\") OR (product_description:\"CAPSUREFIX\") OR (product_description:\"pacing lead\")",
+      "search_terms": [
+        "pacemaker lead",
+        "ICD lead",
+        "implantable cardioverter defibrillator lead",
+        "cardiac resynchronization therapy lead",
+        "CAPSUREFIX"
+      ]
+    },
+    "surgical-robots": {
+      "event_count": 25,
+      "event_query": "((device.generic_name:\"da vinci\") OR (device.brand_name:\"da vinci\")) OR ((device.generic_name:\"da vinci surgical system\") OR (device.brand_name:\"da vinci surgical system\")) OR ((device.generic_name:\"robotic surgical system\") OR (device.brand_name:\"robotic surgical system\")) OR ((device.generic_name:\"intuitive surgical\") OR (device.brand_name:\"intuitive surgical\"))",
+      "recall_count": 8,
+      "recall_query": "(product_description:\"da vinci\") OR (product_description:\"da vinci surgical system\") OR (product_description:\"robotic surgical system\") OR (product_description:\"intuitive surgical\")",
+      "search_terms": [
+        "da vinci",
+        "da vinci surgical system",
+        "robotic surgical system",
+        "intuitive surgical"
+      ]
+    }
+  },
+  "fetched_at": "2026-08-28T22:55:01.858871+00:00"
+}
